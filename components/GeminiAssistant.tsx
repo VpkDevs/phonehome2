@@ -114,7 +114,7 @@ const GeminiAssistant: React.FC = () => {
 
                 for (const part of toolCalls) {
                     const call = part.functionCall;
-                    const args = call.args;
+                    const args = (call.args ?? {}) as Record<string, any>;
                     let resultMsg: Message = { id: Date.now().toString(), role: 'model' };
 
                     // ... (Tool handling logic same as before but cleaner text updates)
