@@ -13,7 +13,7 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "@google/genai": "^1.29.1",
-    "marked": "^17.0.0",
+    "marked": "^18.4.4",
     "canvas-confetti": "latest"
   },
   "devDependencies": {
